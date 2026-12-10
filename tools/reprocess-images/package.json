@@ -1,0 +1,14 @@
+{
+  "name": "reprocess-images",
+  "version": "1.0.0",
+  "description": "Reprocess image-products workflows for all images in a collection using the fin cli",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "reprocess-images": "index.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "commander": "^12.1.0"
+  }
+}
